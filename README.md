@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 I am Saikat Darkar<br>
+👋 I am Saikat Sarkar<br>
 💻 I am a Full Stack Web Developer<br>🌱 Currently improving my skills in modern web technologies<br>🔭 Interested in Web Development & Open Source<br>📚 Always learning new technologies<br>🎯 Goal: Build impactful software and grow as a professional developer
 
 
