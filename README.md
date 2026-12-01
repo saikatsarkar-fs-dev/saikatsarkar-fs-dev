@@ -1,5 +1,6 @@
 # 💫 About Me:
-💻 Full Stack Web Developer<br>🌱 Currently improving my skills in modern web technologies<br>🔭 Interested in Web Development & Open Source<br>📚 Always learning new technologies<br>🎯 Goal: Build impactful software and grow as a professional developer
+ 👋 I am Saikat Darkar 
+💻 I am a Full Stack Web Developer<br>🌱 Currently improving my skills in modern web technologies<br>🔭 Interested in Web Development & Open Source<br>📚 Always learning new technologies<br>🎯 Goal: Build impactful software and grow as a professional developer
 
 
 # 💻 Tech Stack:
